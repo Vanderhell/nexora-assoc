@@ -36,16 +36,16 @@ As a subdirectory, link target `nexora::assoc`. See [integration](docs/INTEGRATI
 
 ## Memory and performance
 
-Historical ESP32-S3 160 MHz: arena 73,832 B; image 213,136 B; observed max stack 6,256 B; full-capacity classification median 4.524 ms / 723,857 cycles. Production code-only size and p95/p99 NOT MEASURED. Historical retained measurements, not measurements from this packaging session. Firmware image size is not production library size. Observed maximum latency is not formal WCET.
+Historical ESP32-S3 160 MHz: arena 73,832 B; image 213,136 B; observed max stack 6,256 B; full-capacity classification median 4.524 ms / 723,857 cycles. Production code-only size and p95/p99 NOT MEASURED. Figures are retained historical measurements; no new performance measurements are claimed here. Firmware image size is not production library size. Observed maximum latency is not formal WCET.
 
 ## Validation and limitations
 
-Historical closure: GCC 4/4, Clang 4/4, ASan 4/4, UBSan 4/4; million-operation differential validation, snapshot fuzzing and ESP32-S3 campaign. Historical reports, not tests executed during packaging. Fresh results are recorded separately in [validation](docs/VALIDATION.md). Exhaustive prototype scans scale with prototype count and bitset words. Retained comparisons favor conventional references in the measured workload.
+Retained validation evidence: GCC 4/4, Clang 4/4, ASan 4/4, UBSan 4/4; million-operation differential validation, snapshot fuzzing and ESP32-S3 campaign. These retained results are historical; current host regression results are reported separately in [validation](docs/VALIDATION.md). Exhaustive prototype scans scale with prototype count and bitset words. Retained comparisons favor conventional references in the measured workload.
 
-Research is closed; no new scientific conclusions are claimed. See [research summary](docs/RESEARCH_SUMMARY.md), [limitations](docs/LIMITATIONS.md), and [contract](docs/CONTRACT.md).
+See [research summary](docs/RESEARCH_SUMMARY.md), [limitations](docs/LIMITATIONS.md), and [contract](docs/CONTRACT.md).
 
 ## License and version
 
 **SPDX-License-Identifier:** Apache-2.0
 
-Licensed under the Apache License, Version 2.0 (`Apache-2.0`). See `LICENSE` and `NOTICE`. NEXORA is not affiliated with the Apache Software Foundation. Version 0.1.0 is initial packaging, not a mature or certified release.
+Licensed under the Apache License, Version 2.0 (`Apache-2.0`). See `LICENSE` and `NOTICE`. NEXORA is not affiliated with the Apache Software Foundation. Version 0.1.0 is the initial version and is not mature or certified.
