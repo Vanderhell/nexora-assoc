@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
 # Limitations — nexora-assoc
 
 Exhaustive prototype scans scale with prototype count and bitset words. Retained comparisons favor conventional references in the measured workload.
