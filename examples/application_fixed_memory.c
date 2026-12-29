@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 /* Synthetic sparse sensor-status patterns; labels are application supplied. */
 #include "combinatorial_memory.h"
 #include <stdint.h>
@@ -5,7 +6,7 @@
 #include <stdio.h>
 
 int main(void) {
-    union { max_align_t align; unsigned char bytes[65536]; } arena;
+    union { long double ld; void *ptr; uint64_t u64; unsigned int ui; unsigned char bytes[65536]; } arena;
     const cm_config config = {64u, 0u, 64u, 16u, 2u, 12u, 1u, 4u};
     const uint8_t normal[8] = {0x05u, 0u, 0u, 0u, 0u, 0u, 0u, 0u};
     const uint8_t query[8]  = {0x07u, 0u, 0u, 0u, 0u, 0u, 0u, 0u};

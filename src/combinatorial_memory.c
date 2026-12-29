@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #include "combinatorial_memory.h"
 #include "combinatorial_memory_internal.h"
 #include <string.h>

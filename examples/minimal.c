@@ -1,10 +1,11 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #include "combinatorial_memory.h"
 #include <stdint.h>
 #include <stddef.h>
 #include <stdio.h>
 
 int main(void) {
-    union { max_align_t align; unsigned char bytes[65536]; } arena;
+    union { long double ld; void *ptr; uint64_t u64; unsigned int ui; unsigned char bytes[65536]; } arena;
     const cm_config config = {64u, 0u, 64u, 8u, 1u, 16u, 1u, 4u};
     const uint8_t pattern[8] = {0x03u, 0u, 0u, 0u, 0u, 0u, 0u, 0u};
     cm_context *memory = NULL;

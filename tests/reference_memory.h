@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #ifndef CM_REFERENCE_MEMORY_H
 #define CM_REFERENCE_MEMORY_H
 #include "combinatorial_memory.h"

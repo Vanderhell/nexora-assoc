@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #include "reference_memory.h"
 #include <stdlib.h>
 #include <string.h>

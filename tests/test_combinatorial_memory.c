@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #define _ISOC11_SOURCE
 #include "combinatorial_memory.h"
 #include <assert.h>
